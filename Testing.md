@@ -22,6 +22,14 @@ Review is started automatically when pull request is created.
 Each review shall have at least 2 reviewers. Maximal number of reviewers shall be 4 (in extreme cases) as we value our time. Studies present that there is very little value from adding 5th and additional reviewers.
 At least one of reviewers shall be experienced project member (desirably [@mdabrowski1990](https://github.com/mdabrowski1990)).
 
+### Review Checklist
+There are no strick rules how to perform the review (you can always do it ad-hoc). Consider it as a guidelines and recommendation:
+- [ ] Are all features from linked stories implemented?
+- [ ] Is implementation compatible with related designs?
+- [ ] Are unit tests included?
+- [ ] Do unit and integration tests provide 100% coverage for decisions?
+- [ ] Is documentation updated accordingly or is there linked [documentation task](https://github.com/mdabrowski1990/uds/labels/documentation) to make this happen?
+
 # Dynamic Tests
 ## Unit Tests
 ## Software Integration Tests
