@@ -11,4 +11,4 @@ List of guidelines that we at least try to follow:
 - [common sense](https://en.wikipedia.org/wiki/Common_sense)
 
 # Verification
-Compliance with some of these standards/guidelines is checked during [Static Test Analysis](https://github.com/mdabrowski1990/uds/wiki/Testing#static-code-analysis) and [Review](https://github.com/mdabrowski1990/uds/wiki/Testing#review).
+Compliance with some of these guidelines is checked during [Static Test Analysis](https://github.com/mdabrowski1990/uds/wiki/Testing#static-code-analysis) and [Review](https://github.com/mdabrowski1990/uds/wiki/Testing#review), so please do not violate them on purpose unless you have a good reason for that.
