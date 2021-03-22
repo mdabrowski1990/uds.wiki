@@ -1,5 +1,5 @@
 # Static Testing
-[Static Testing](https://www.tutorialspoint.com/software_testing_dictionary/static_testing.htm) is a testing technique in which the software is tested without executing the code. In this project, we do both, execute [Static Code Analysis](#static-code-analysis) and conduct [review](#review). Both of these static testing techniques are considered mandatory.
+[Static Testing](https://www.tutorialspoint.com/software_testing_dictionary/static_testing.htm) is a testing technique in which the software is tested without executing the code. In this project, we do both, execute [Static Code Analysis](#static-code-analysis) and conduct [reviews](#review). Both of these static testing approaches are considered mandatory.
 
 ## Static Code Analysis
 We execute static code analysis automatically on every commit according to [Continous Integration workflow configuration](https://github.com/mdabrowski1990/uds/blob/main/.github/workflows/ci.yml).
@@ -8,7 +8,7 @@ We use [prospector](https://github.com/PyCQA/prospector) as test runner and mana
 - [pyflakes](https://github.com/PyCQA/pyflakes)
 - [pydocstyle](https://github.com/PyCQA/pydocstyle)
 - [pycodestyle](https://github.com/PyCQA/pycodestyle)
-- [MyOy](https://github.com/python/mypy)
+- [MyPy](https://github.com/python/mypy)
 - [Vulture](https://github.com/jendrikseipp/vulture)
 - [McCabe](https://github.com/PyCQA/mccabe)
 - [Pyroma](https://github.com/regebro/pyroma)
