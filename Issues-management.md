@@ -29,5 +29,5 @@ Each [milestone](https://github.com/mdabrowski1990/uds/milestones) is meant to d
 
 
 ## Workflow
-[Development project](https://github.com/mdabrowski1990/uds/projects/1) is used to track progress and current status of the stories. On the picture below, you can see the workflow of the isssues. It is rather intuitive, but if you have any doubts, you would probably find missing information in [Software Development Life Cycle article](https://github.com/mdabrowski1990/uds/wiki/Software-Development-Life-Cycle).
+[Development project](https://github.com/mdabrowski1990/uds/projects/1) is used to track progress and current status of the stories. On the picture below, you can see the workflow of the isssues. It is rather intuitive, but if you have any doubts, you would probably find missing information in [Software Development Life Cycle article](https://github.com/mdabrowski1990/uds/wiki/Software-Development-Life-Cycle).  
 ![Issues Workflow](https://i.imgur.com/5he3rUX.jpg)
