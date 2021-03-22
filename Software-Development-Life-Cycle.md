@@ -11,40 +11,30 @@ Due to limited resources that we have available for the project, I want to focus
 
 
 ## Planning
-This phase is all about analysing the needs of our sponsors and user. It is meant to optimize and adjust a general long-term plan that we have, so the project provides maximal value to our stakeholders.
+This phase is all about analysing the needs of our sponsors and users. It is meant to optimize and adjust a general long-term development plan, so the project provides maximal value to our stakeholders.
 
 Input:
-- All kind of requirements:
-  - [ISO Standards](https://github.com/mdabrowski1990/uds/wiki/ISO-Standards)
+- Requirements (e.g. [ISO Standards](https://github.com/mdabrowski1990/uds/wiki/ISO-Standards))
 - Sponsors requests
-- [Issues created by users](https://github.com/mdabrowski1990/uds/issues?q=is%3Aissue+is%3Aopen+%5BINVESTIGATE%5D+in%3Atitle)
+- [Existing issues](https://github.com/mdabrowski1990/uds/issues?q=is%3Aopen+is%3Aissue) (especially [issues without milestone](https://github.com/mdabrowski1990/uds/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone))
+- [Dependencies](https://github.com/mdabrowski1990/uds/blob/main/requirements.txt)
 
 <a name="planning-output">Output</a>:
 - Piorities and roadmap defined on [group forum](https://groups.google.com/g/uds-package-development)
 - [Milestones](https://github.com/mdabrowski1990/uds/milestones) with general scope defined or refined
 
 
-
-TODO
-
-
-
-
-
 ## Defining
-Once, the planning is completed, we can define tasks with the scope of actual work do.  to track it efficiently. Each task shall contain following information:
-- What features/functionalities is it meant to provide for users?
-- What existing functionalities does this change affect (e.g. Server, Client, CAN Transport Interface)?
-- How would we test the change?
-  - What kind of dynamic tests would we perform to make sure that the change does not introduce critical bugs?
-  - How would we check that the feature/functionality is integrated and can be used with already existing software?
-  - Are there any new system tests required/desired to test this feature/functionality?
-- Acceptance criteria (how do we know that the task is completed)
+Defining is all about creating issues which describes 'what to do'. To make it efficiently, please follow guidelines described on [issues management page](https://github.com/mdabrowski1990/uds/wiki/Issues-management).
 
 Input to this phase is [output from planning phase](#planning-output).
 
 <a name="defining-output">Output</a>:
 - New story/stories created in [development project](https://github.com/mdabrowski1990/uds/projects/1)
+
+
+TODO
+
 
 ## Design
 It would be great to have [UML](https://pl.wikipedia.org/wiki/Unified_Modeling_Language) models for our software, but to be honest I do not see this happening. Therefore, I decided to accept any form of design files (unless we decide to change this decision). As a lone developer, I have started with schemes which I have drawn in my notebook. You can use [draw.io](https://app.diagrams.net/) or any other tool that you feel confortable with. The point is, I want us to make designs and plan the code (interfaces, how it interacts with existing code/functionalities, etc.) before we start the actual implementation.
