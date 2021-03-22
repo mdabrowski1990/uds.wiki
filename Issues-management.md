@@ -1,5 +1,5 @@
 # Overview
-Issues are managed in built-in [issues tracking system](https://github.com/mdabrowski1990/uds/issues). 
+Issues are managed in built-in [issues tracking system](https://github.com/mdabrowski1990/uds/issues) that relies on [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)).
 
 
 ## Labels
@@ -34,6 +34,8 @@ Issue description shall contain following information:
   - How would we check that the feature/functionality is integrated and can be used with already existing software?
   - Are there any new system tests required/desired to test this feature/functionality?
 - Acceptance criteria (how do we know that the task is completed)
+
+Tip: To make good issues, you can follow [INVEST](https://agileforall.com/new-to-agile-invest-in-good-user-stories/) guidelines.
 
 
 ## Milestones
