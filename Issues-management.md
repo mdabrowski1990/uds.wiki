@@ -24,6 +24,18 @@ Issues are managed in built-in [issues tracking system](https://github.com/mdabr
   - help wanted - use it if you are assigned to a issue, but you kinda stack or you do not know what to do next
 
 
+## Description
+Description is the most important part of the good issue. If we do it properly we will avoid ambiguity and unnecessary implementation.  
+Issue description shall contain following information:
+- What features/functionalities is issue meant to provide for users?
+- What existing functionalities does this change affect (e.g. Server, Client, CAN Transport Interface)?
+- How would we test the change?
+  - What kind of dynamic tests would we perform to make sure that the change does not introduce critical bugs?
+  - How would we check that the feature/functionality is integrated and can be used with already existing software?
+  - Are there any new system tests required/desired to test this feature/functionality?
+- Acceptance criteria (how do we know that the task is completed)
+
+
 ## Milestones
 Each [milestone](https://github.com/mdabrowski1990/uds/milestones) is meant to describe one major release. It must contain description what is the intention of the release and what value does it carry.
 
