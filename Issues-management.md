@@ -3,7 +3,7 @@ Issues are managed in built-in [issues tracking system](https://github.com/mdabr
 
 
 ## Labels
-[Issues labels](https://github.com/mdabrowski1990/uds/labels) catogories and explanation:
+[Issues labels](https://github.com/mdabrowski1990/uds/labels) categorized and explained:
 - type - each issue shall have at least one label from this group assigned:
   - bug - reports malfunction of the [product](https://github.com/mdabrowski1990/uds) which is unrelated to security ([how to report security issues]())
   - enhancement - feature request for code improvement
@@ -29,4 +29,5 @@ Each [milestone](https://github.com/mdabrowski1990/uds/milestones) is meant to d
 
 
 ## Workflow
-[TODO](https://github.com/mdabrowski1990/uds/projects/1)
+[Development project](https://github.com/mdabrowski1990/uds/projects/1) is used to track progress and current status of the stories. On the picture below, you can see the workflow of the isssues. It is rather intuitive, but if you have any doubts, you would probably find missing information in [Software Development Life Cycle article](https://github.com/mdabrowski1990/uds/wiki/Software-Development-Life-Cycle).
+![Issues Workflow](https://i.imgur.com/5he3rUX.jpg)
