@@ -19,13 +19,13 @@ Entire static code analysis execution is performed according to [the one policy 
 [Review](https://www.tutorialspoint.com/software_testing_dictionary/review.htm) is started automatically when pull request is created.
 
 ### Reviewers Selection
-Each review shall have at least 2 reviewers. Maximal number of reviewers shall be 4 (in extreme cases) as we value our time. Studies present that there is very little value from adding 5th and additional reviewers.
-At least one of reviewers shall be experienced project member (desirably [@mdabrowski1990](https://github.com/mdabrowski1990)).
+Each review shall have at least 2 reviewers. Number of reviewers shall not exceed 4 (extreme case) as we value our time and studies proves that there is very little value from having 5th reviewer.
+At least one of the reviewers shall be experienced project member (desirably [@mdabrowski1990](https://github.com/mdabrowski1990)).
 
 ### Review Checklist
-There are no strick rules how to perform the review (you can always do it ad-hoc). Consider it as a guidelines and recommendation:
+There are no strick rules how to perform the review (you can always do it ad-hoc or use any other reading rechnique). Consider this checklist as a guideline and recommendation what to focus on (e.g. in case of doubts):
 - [ ] Are all features from linked stories implemented?
-- [ ] Are all new functionalities accessable and explained? Please anser these question from user perspective.
+- [ ] Are all new functionalities accessable and explained? Please answer this question from user perspective.
 - [ ] Is implementation compatible with related designs?
 - [ ] Are unit tests included?
 - [ ] Does unit tests provide 100% [decisions coverage](https://www.tutorialspoint.com/software_testing_dictionary/decision_coverage_testing.htm)?
@@ -33,19 +33,24 @@ There are no strick rules how to perform the review (you can always do it ad-hoc
 - [ ] Is documentation updated accordingly or is there linked [documentation task](https://github.com/mdabrowski1990/uds/labels/documentation) to make this happen?
 
 # Dynamic Tests
-During [Dynamic Testing](https://www.tutorialspoint.com/software_testing_dictionary/dynamic_testing.htm) software is executed to test it.
+During [Dynamic Testing](https://www.tutorialspoint.com/software_testing_dictionary/dynamic_testing.htm) software is compiled and executed to test it.
 
 ## Unit Tests
-[Unit tests](https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm) are mandatory in this project. It would be nice if you wrote your code using [TDD](https://www.tutorialspoint.com/software_testing_dictionary/test_driven_development.htm), but it is not required nor verified. It is desired to have 100% [decisions coverage](https://www.tutorialspoint.com/software_testing_dictionary/decision_coverage_testing.htm) though.
-[Location of unit tests.](https://github.com/mdabrowski1990/uds/tree/main/tests/software_tests)
+[Unit tests](https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm) are mandatory in this project. It would be nice if you could write your code using [TDD](https://www.tutorialspoint.com/software_testing_dictionary/test_driven_development.htm), but it is not required nor verified.  
+Unit tests [decisions coverage](https://www.tutorialspoint.com/software_testing_dictionary/decision_coverage_testing.htm) is checked though and desired value is 100% so please have this in mind.  
+[Location of unit tests.](https://github.com/mdabrowski1990/uds/tree/main/tests/software_tests)  
+[Test coverage assesment.](https://coveralls.io/github/mdabrowski1990/uds)
 
 ## Software Integration Tests
-[Integration tests](https://www.tutorialspoint.com/software_testing_dictionary/integration_testing.htm) are expected to be created for critical functionalities to make sure that the users always receive fully functional product without major defects.
-[Location of integration tests.](https://github.com/mdabrowski1990/uds/tree/main/tests/software_tests)
+[Integration tests](https://www.tutorialspoint.com/software_testing_dictionary/integration_testing.htm) are expected to be created for critical functionalities to make sure that the users always receive fully functional product without major defects.  
+Integration tests are taken into account during assesment of [decisions coverage](https://www.tutorialspoint.com/software_testing_dictionary/decision_coverage_testing.htm).  
+[Location of integration tests.](https://github.com/mdabrowski1990/uds/tree/main/tests/software_tests)  
+[Test coverage assesment.](https://coveralls.io/github/mdabrowski1990/uds)
 
 ## System Tests
-During [system tests](https://www.tutorialspoint.com/software_testing_dictionary/system_testing.htm) we make sure that there are no big issues when hardware is integrated with software. It means that we are able to use our package to communicate over certain buses using certain dedicated hardware for it (e.g. [CAN bus](https://en.wikipedia.org/wiki/CAN_bus) and [VN1600](https://www.vector.com/int/en/products/products-a-z/hardware/network-interfaces/vn16xx/)).
+During [system tests](https://www.tutorialspoint.com/software_testing_dictionary/system_testing.htm) we make sure that our software cooperates with the hardware as expected.  
+Example system test would check that our package can be used to communicate over CAN using dedicated hardware for it (e.g. [VN1600](https://www.vector.com/int/en/products/products-a-z/hardware/network-interfaces/vn16xx/)).
 [Location of system tests.](https://github.com/mdabrowski1990/uds/tree/main/tests/system_tests)
 
 ## Acceptance Tests
-[Acceptance Tests](https://www.tutorialspoint.com/software_testing_dictionary/acceptance_testing.htm) will usually be system tests suites related to functionalities that were updated (preferable for all currently supported bus types).
+[Acceptance Tests](https://www.tutorialspoint.com/software_testing_dictionary/acceptance_testing.htm) strategy is decided prior each release.
