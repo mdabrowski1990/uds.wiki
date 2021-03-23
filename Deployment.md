@@ -3,8 +3,8 @@ By deployment, we understand release of a new package version that is available 
 
 
 # Preconditions
-To make sure whether we are ready for the next release, please use the checklist below. All bullet points shall be satisfied.
-- [ ] For a release [milestone](https://github.com/mdabrowski1990/uds/milestones), are there all issues completed?
+To check whether the package is ready for the next release, please use the checklist below. All bullet points shall be satisfied.
+- [ ] For a release [milestone](https://github.com/mdabrowski1990/uds/milestones), are there all issues closed?
 - [ ] Is [readme file](https://github.com/mdabrowski1990/uds/blob/main/README.rst) up to date?
 - [ ] Is [documentation](https://github.com/mdabrowski1990/uds/tree/main/docs) updated for all new features?
 - [ ] Are all critical issues fixed?
@@ -12,7 +12,7 @@ To make sure whether we are ready for the next release, please use the checklist
 
 # Completion
 To fully release new version of the package, please make sure that all of these steps are completed:
-- [ ] Assign new version according to [semantic versioning](https://semver.org/)
+- [ ] Assign new version according to [semantic versioning](https://semver.org/).
 - [ ] Upload documentation for new version:
   - [ ] [UDS - ReadTheDocs](https://uds.readthedocs.io/en/)
   - [ ] [UDS - GitHub Pages](https://mdabrowski1990.github.io/uds/)
