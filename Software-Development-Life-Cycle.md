@@ -33,16 +33,14 @@ Input to this phase is [output from planning phase](#planning-output).
 - New story/stories created in [development project](https://github.com/mdabrowski1990/uds/projects/1)
 
 
-TODO
-
-
 ## Design
-It would be great to have [UML](https://pl.wikipedia.org/wiki/Unified_Modeling_Language) models for our software, but to be honest I do not see this happening. Therefore, I decided to accept any form of design files (unless we decide to change this decision). As a lone developer, I have started with schemes which I have drawn in my notebook. You can use [draw.io](https://app.diagrams.net/) or any other tool that you feel confortable with. The point is, I want us to make designs and plan the code (interfaces, how it interacts with existing code/functionalities, etc.) before we start the actual implementation.
+This phase is all about planning code implementation. More about creating designs and can be found in [this article](https://github.com/mdabrowski1990/uds/wiki/Designs).
 
 Input to this phase is [output from defining phase](#defining-output).
 
 <a name="design-output">Output</a>:
-- Schemes (in any form) which decribes what will be added/changed to the existing code to provide additional functionality. These schemes shall be added to the related user story.
+- Scheme(s) which decribes what would be added/changed in existing code for the purpose of the related issue.
+- All schemes (even drafts) shall be added or linked with the related issue(s).
 
 ### Implementation
 Please follow these simple rule when implementing the code:
