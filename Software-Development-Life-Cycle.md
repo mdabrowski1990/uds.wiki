@@ -42,50 +42,32 @@ Input to this phase is [output from defining phase](#defining-output).
 - Scheme(s) which decribes what would be added/changed in existing code for the purpose of the related issue.
 - All schemes (even drafts) shall be added or linked with the related issue(s).
 
-### Implementation
-Please follow these simple rule when implementing the code:
-- Before you start coding, please assign yourself to approriate issue in [issues tracking project](https://github.com/mdabrowski1990/uds/projects/1).
-- You must never commit directly to main branch (it is blocked). Please create separate branch to track your changes.
-- I encourage everyone to use TDD, aTDD, pair-programming and ofter walkthroughs/informal reviews (e.g. [rubber duck debugging](https://en.wikipedia.org/wiki/Rubber_duck_debugging)), but it is really up to you how you implement your tasks.
-- Unit tests are must have and they must be merged together with the code (there is no approval for merging code and unit tests separately).
-- Before pull request is created, all acceptance criteria (defined in related tasks) should be met.
-- Pull request must be linked with tasks (defined in [issues tracking project](https://github.com/mdabrowski1990/uds/projects/1)) that it implements.
-- Before code is merged, it must be [reviewed and approved](#review).
+
+## Implementation
+To start a task, please assign yourself to any of [defined issues](https://github.com/mdabrowski1990/uds/projects/1) related to current [milestone](https://github.com/mdabrowski1990/uds/milestones) (the one on top). Then you shall create new branch as described in [repository management approach](https://github.com/mdabrowski1990/uds/wiki/Repository-management).  
+Please follow [the coding standard](https://github.com/mdabrowski1990/uds/wiki/Coding-Standard) in your implementation. You shall also have [testing approach](https://github.com/mdabrowski1990/uds/wiki/Testing) in your mind, especially [unit tests](https://github.com/mdabrowski1990/uds/wiki/Testing#unit-tests) as they shall be delivered with your task and [static code analysis](https://github.com/mdabrowski1990/uds/wiki/Testing#static-code-analysis) as you have to pass it.
+To end your story, create pull request and initiate [review](https://github.com/mdabrowski1990/uds/wiki/Testing#review).
 
 Input to this phase is [output from defining phase](#defining-output).
 
 <a name="implementation-output">Output</a>:
-- Updated [main branch](https://github.com/mdabrowski1990/uds/tree/main) with changes that were delivered.
+- Changes delivered to [main branch](https://github.com/mdabrowski1990/uds/tree/main).
 
-#### Static Code Analysis
-Static Code Analysis is performed automatically on each commit according the [policy file](https://github.com/mdabrowski1990/uds/blob/main/tests/prospector_profile.yaml).
 
-#### Review
-Review before each pull request is mandatory.
-Desired number of reviewers: 2-4 (with one senior member).
-
-### Testing
-In this phase, system (e.g. exploratory) tests might be executed. The idea is to confirm that the pacakge has no major problems and it is ready to be released.
-We would like to have all system tests executed before the deployment, but I am aware that this will be problematic, therefore the scope of tests will be decided before each release after analysis of changes impact on the delivered product.
+## Testing
+This phase is meant to check whether the code is ready for a new release. We would like to have all [prepared system tests](https://github.com/mdabrowski1990/uds/tree/main/tests/system_tests) executed in this phase, but the minimal scope of testing will be defined in the [milestone](https://github.com/mdabrowski1990/uds/milestones) or included stories (created in [defining](#defining) phase).
 
 Input to this phase is [output from implementation phase](#implementation-output).
 
 <a name="testing-output">Output</a>:
+- Test reports
 - [Issues](https://github.com/mdabrowski1990/uds/issues/new/choose) (most likely [bugs](https://github.com/mdabrowski1990/uds/issues/new?assignees=&labels=bug&template=00_bug_report.md&title=%5BINVESTIGATE%5D+enter+short+name+here)) related to all findings discovered during testing.
 
-### Deployment
-We want to release new versions of our package as often as possible. To make sure the product is ready, please complete this checklist:
-- [ ] Is [readme file](https://github.com/mdabrowski1990/uds/blob/main/README.rst) updated?
-- [ ] Is [documentation](https://github.com/mdabrowski1990/uds/tree/main/docs) updated with desription for all new features?
 
-Perform following actions to complete release of the new version:
-- [ ] Assign new version according to [semantic versioning](https://semver.org/)
-- [ ] Upload new version of documentation:
-  - [ ] [UDS - ReadTheDocs](https://uds.readthedocs.io/en/latest/)
-  - [ ] [UDS - GitHub Pages](https://mdabrowski1990.github.io/uds/)
-- [ ] Upload new version to pypi with release notes.
+## Deployment
+Deployment phase is all about releasing new version of the product. For details (what is required? what to do? etc.), please refer to [deployment article](https://github.com/mdabrowski1990/uds/wiki/Deployment).
 
 Input to this phase is [output from testing phase](#testing-output).
 
 Output:
-- New version of the package.
+- Released new version of the package.
