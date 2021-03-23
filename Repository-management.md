@@ -1,3 +1,5 @@
+TODO: refine
+
 Please follow these simple rule when implementing the code:
 - You must never commit directly to main branch (it is blocked). Please create separate branch to track your changes.
 - I encourage everyone to use TDD, aTDD, pair-programming and ofter walkthroughs/informal reviews (e.g. [rubber duck debugging](https://en.wikipedia.org/wiki/Rubber_duck_debugging)), but it is really up to you how you implement your tasks.
