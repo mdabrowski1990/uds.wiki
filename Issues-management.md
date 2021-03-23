@@ -1,11 +1,11 @@
 # Overview
-Issues are managed in built-in [issues tracking system](https://github.com/mdabrowski1990/uds/issues) that relies on [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)).
+Issues are managed in built-in [issues tracking system](https://github.com/mdabrowski1990/uds/issues) that uses [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)).
 
 
 ## Labels
 [Issues labels](https://github.com/mdabrowski1990/uds/labels) categorized and explained:
-- type - each issue shall have at least one label from this group assigned:
-  - bug - reports malfunction of the [product](https://github.com/mdabrowski1990/uds) which is unrelated to security ([how to report security issues]())
+- type - each issue shall have assigned at least one label from this group:
+  - bug - malfunction report of the [product](https://github.com/mdabrowski1990/uds) which is unrelated to security ([this is guideline to report security issues](https://github.com/mdabrowski1990/uds/blob/main/SECURITY.md))
   - enhancement - feature request for code improvement
   - documentation - feature request for documentation improvement
   - question - user question
@@ -17,11 +17,11 @@ Issues are managed in built-in [issues tracking system](https://github.com/mdabr
   - K-Line - related to K-Line specific implementation or characterstic
 - closure reason - use labels from these group to mark issues that are closed without resolution:
   - duplicate - another simlar issue is already created
-  - invalid - either not enough information is provided (even after a request for clarification) or it is unrelated to this [product](https://github.com/mdabrowski1990/uds)
+  - invalid - either not enough information is provided (even after a request for clarification) or it is classified as unrelated to this project
   - wontfix - even though we accept that the issue is valid, we decide to acknowledge the risk and consciously ignore it
 - others:
   - dependecies - issues created by [dependabot](https://docs.github.com/en/code-security/supply-chain-security/configuring-dependabot-security-updates)
-  - help wanted - use it if you are assigned to a issue, but you kinda stack or you do not know what to do next
+  - help wanted - use it if you are assigned to an issue, but you stack and do not know what to do next
 
 
 ## Description
@@ -39,7 +39,7 @@ Tip: To make good issues, you can follow [INVEST](https://agileforall.com/new-to
 
 
 ## Milestones
-Each [milestone](https://github.com/mdabrowski1990/uds/milestones) is meant to describe one major release. It must contain description what is the intention of the release and what value does it carry.
+Each [milestone](https://github.com/mdabrowski1990/uds/milestones) is meant to describe one release. It must contain description what is the intention of the release and what value does it carry.
 
 
 ## Workflow
