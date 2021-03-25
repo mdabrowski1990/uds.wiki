@@ -17,3 +17,4 @@ To fully release new version of the package, please make sure that all of these 
   - [ ] [UDS - ReadTheDocs](https://uds.readthedocs.io/en/)
   - [ ] [UDS - GitHub Pages](https://mdabrowski1990.github.io/uds/)
 - [ ] Upload new version to PyPi (with release notes attached).
+- [ ] Add tag to git commit with released version of the package as described [here](https://github.com/mdabrowski1990/uds/wiki/Repository-management#releases).
