@@ -40,12 +40,14 @@ During [Dynamic Testing](https://www.tutorialspoint.com/software_testing_diction
 ## Unit Tests
 [Unit tests](https://www.tutorialspoint.com/software_testing_dictionary/unit_testing.htm) are mandatory in this project. It would be nice if you could write your code using [TDD](https://www.tutorialspoint.com/software_testing_dictionary/test_driven_development.htm), but it is not required nor verified.  
 Unit tests [decisions coverage](https://www.tutorialspoint.com/software_testing_dictionary/decision_coverage_testing.htm) is checked though and desired level is 100% so please have this in mind.  
+Unit tests are executed automatically on every commit according to [Continous Integration workflow configuration](https://github.com/mdabrowski1990/uds/blob/main/.github/workflows/ci.yml).  
 [Location of unit tests](https://github.com/mdabrowski1990/uds/tree/main/tests/software_tests).  
 [Test coverage assesment](https://coveralls.io/github/mdabrowski1990/uds).
 
 ## Software Integration Tests
 [Integration tests](https://www.tutorialspoint.com/software_testing_dictionary/integration_testing.htm) are expected to be created for critical functionalities to make sure that the users always receive fully functional product without major defects.  
 Integration tests are taken into account during assessment of [decisions coverage](https://www.tutorialspoint.com/software_testing_dictionary/decision_coverage_testing.htm).  
+Integration tests are executed automatically on every commit according to [Continous Integration workflow configuration](https://github.com/mdabrowski1990/uds/blob/main/.github/workflows/ci.yml).  
 [Location of integration tests](https://github.com/mdabrowski1990/uds/tree/main/tests/software_tests).  
 [Test coverage assesment](https://coveralls.io/github/mdabrowski1990/uds).
 
