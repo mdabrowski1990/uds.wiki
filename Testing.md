@@ -33,6 +33,8 @@ There are no strick rules how to perform the review (you can always do it ad-hoc
 - [ ] Is documentation updated accordingly or is there link for proper [documentation task](https://github.com/mdabrowski1990/uds/labels/documentation)?
 - [ ] Are all Acceptance Criteria met?
 
+## Static Application Security Testing
+Security tests are executed daily according to the schedule defined in [security workflow file](https://github.com/mdabrowski1990/uds/blob/main/.github/workflows/codeql-analysis.yml). Here are available [results of security CI workflow ](https://github.com/mdabrowski1990/uds/actions/workflows/codeql-analysis.yml).
 
 # Dynamic Tests
 During [Dynamic Testing](https://www.tutorialspoint.com/software_testing_dictionary/dynamic_testing.htm) software is compiled and executed to test it.
