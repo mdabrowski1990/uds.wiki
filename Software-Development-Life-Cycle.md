@@ -10,7 +10,7 @@
 6. [Deployment](#deployment)
 
 
-## Planning
+# Planning
 This phase is all about analysing the needs of our sponsors and users. It is meant to optimize and adjust a general long-term development plan, so the project provides maximal value to our stakeholders.  
 
 **Input**:
@@ -25,7 +25,7 @@ This phase is all about analysing the needs of our sponsors and users. It is mea
 - Draft of new [issues](https://github.com/mdabrowski1990/uds/issues)
 
 
-## Defining
+# Defining
 Defining is all about creating issues which describes 'what to do'. To make it efficiently, please follow guidelines described on [issues management page](https://github.com/mdabrowski1990/uds/wiki/Issues-management).  
 
 **Input** to this phase is [output from planning phase](#planning-output).  
@@ -38,7 +38,7 @@ Defining is all about creating issues which describes 'what to do'. To make it e
   - Desired completion date is roughly estimated
 
 
-## Design
+# Design
 This phase is all about planning code implementation.  
 Details about our approach to designs can found in [designs article](https://github.com/mdabrowski1990/uds/wiki/Designs).  
 
@@ -49,7 +49,7 @@ Details about our approach to designs can found in [designs article](https://git
 - All created schemes shall be added or linked with the related issue(s).
 
 
-## Implementation
+# Implementation
 To start a task, please assign yourself to any of [defined issues](https://github.com/mdabrowski1990/uds/projects/1) related to current [milestone](https://github.com/mdabrowski1990/uds/milestones) (the one on top). Then you shall create new branch as described in [repository management approach](https://github.com/mdabrowski1990/uds/wiki/Repository-management).  
 Please follow [the coding standard](https://github.com/mdabrowski1990/uds/wiki/Coding-Standard) in your implementation. You shall also have [testing approach](https://github.com/mdabrowski1990/uds/wiki/Testing) in your mind, especially [unit tests](https://github.com/mdabrowski1990/uds/wiki/Testing#unit-tests) as they shall be delivered with your task and [static code analysis](https://github.com/mdabrowski1990/uds/wiki/Testing#static-code-analysis) as you have to pass it.  
 To end your task, create pull request and complete [review](https://github.com/mdabrowski1990/uds/wiki/Testing#review).  
@@ -60,7 +60,7 @@ To end your task, create pull request and complete [review](https://github.com/m
 - Changes delivered to [main branch](https://github.com/mdabrowski1990/uds/tree/main).
 
 
-## Testing
+# Testing
 This phase is meant to check whether the code is ready for a new release. We would like to have all [system tests](https://github.com/mdabrowski1990/uds/tree/main/tests/system_tests) executed in this phase, but the minimal scope of testing will be defined in the [milestone](https://github.com/mdabrowski1990/uds/milestones) or included in tasks (which were created in [defining](#defining) phase).  
 
 **Input** to this phase is [output from implementation phase](#implementation-output).  
@@ -70,7 +70,7 @@ This phase is meant to check whether the code is ready for a new release. We wou
 - [Issues](https://github.com/mdabrowski1990/uds/issues/new/choose) (most likely [bugs](https://github.com/mdabrowski1990/uds/issues/new?assignees=&labels=bug&template=00_bug_report.md&title=%5BINVESTIGATE%5D+enter+short+name+here)) related to all findings discovered during testing.
 
 
-## Deployment
+# Deployment
 Deployment phase is all about releasing new version of the product. For details (what is required? what to do? etc.), please refer to [deployment article](https://github.com/mdabrowski1990/uds/wiki/Deployment).  
 
 **Input** to this phase is [output from testing phase](#testing-output).
