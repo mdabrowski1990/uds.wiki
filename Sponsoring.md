@@ -26,9 +26,9 @@ I won't write an essay as I prefer to keep things simple. These are the main rea
 
 
 # How can you sponsor us?
-- Fund or share ISO Standards
+- Fund or share [ISO Standards](https://github.com/mdabrowski1990/uds/wiki/ISO-Standards)
 - [Sponsor me on github](https://github.com/sponsors/mdabrowski1990)
 - [Sponsor the project or particular issue on Issuehunt](https://issuehunt.io/r/mdabrowski1990/uds)
 - [Sponsor the project on Liberpay](https://liberapay.com/mdabrowski1990)
 - [Sponsor the project on LFX Crowdfunding](https://crowdfunding.lfx.linuxfoundation.org/projects/uds)
-- [Hire me to complete certain feature](https://otechie.com/mdabrowski)
+- [Hire me to complete certain features](https://otechie.com/mdabrowski)
