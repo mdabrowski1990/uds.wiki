@@ -26,11 +26,7 @@ I won't write an essay as I prefer to keep things simple. These are the main rea
 
 
 # How can you sponsor us?
-- Fund ISO Standards:
-  - [UDS](https://www.paypal.com/pools/c/8xzKVUT0ba)
-  - [UDS with CAN](https://www.paypal.com/pools/c/8xBlQ11Adr)
-  - [UDS with LIN](https://www.paypal.com/pools/c/8xBlUHGPpE)
-  - [UDS with Ethernet](https://www.paypal.com/pools/c/8xBm451jNW)
+- Fund or share ISO Standards
 - [Sponsor me on github](https://github.com/sponsors/mdabrowski1990)
 - [Sponsor the project or particular issue on Issuehunt](https://issuehunt.io/r/mdabrowski1990/uds)
 - [Sponsor the project on Liberpay](https://liberapay.com/mdabrowski1990)
