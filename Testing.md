@@ -13,7 +13,9 @@ We use [prospector](https://github.com/PyCQA/prospector) as test runner and mana
 - [McCabe](https://github.com/PyCQA/mccabe)
 - [Pyroma](https://github.com/regebro/pyroma)
 
-Entire static code analysis execution is performed according to [the one policy file](https://github.com/mdabrowski1990/uds/blob/main/tests/prospector_profile.yaml).
+Prospector run is configured in [prospector policy file](https://github.com/mdabrowski1990/uds/blob/main/tests/prospector_profile.yaml).
+
+Additionally, security scans are configured in [codeql analysis workflow file](https://github.com/mdabrowski1990/uds/blob/main/.github/workflows/codeql-analysis.yml) to execute daily. It is performed to confirm that the code is safe to use. [Results of security scans](https://github.com/mdabrowski1990/uds/actions/workflows/codeql-analysis.yml) are available for all the users.
 
 ## Review
 [Review](https://www.tutorialspoint.com/software_testing_dictionary/review.htm) is started automatically when pull request is created.
