@@ -24,4 +24,7 @@ To fully release new version of the package, please make sure that all of these 
   - `python -m pip install --upgrade twine`
   - `python -m twine upload --repository testpypi dist/*`  # to upload to test server first
   - `python -m twine upload --repository pypi dist/*`
+
+    When using twine, you will be prompted for a username and password. For the username, use `__token__`. For the password, use the token value, including the `pypi- prefix`.
+
 - [ ] Add tag to git commit with released version of the package as described [here](https://github.com/mdabrowski1990/uds/wiki/Repository-management#releases).
