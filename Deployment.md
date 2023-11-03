@@ -16,5 +16,12 @@ To fully release new version of the package, please make sure that all of these 
 - [ ] Upload documentation for new version:
   - [ ] [UDS - ReadTheDocs](https://uds.readthedocs.io/en/)
   - [ ] [UDS - GitHub Pages](https://mdabrowski1990.github.io/uds/)
-- [ ] Upload new version to PyPi (with release notes attached).
+- [ ] Upload new version to PyPI (with release notes attached).
+  - `python -m pip install -U setuptools`
+  - `python -m pip install -U wheel`
+  - `python -m pip install -U build`
+  - `python -m build --wheel`
+  - `python -m pip install --upgrade twine`
+  - `python -m twine upload --repository testpypi dist/*`  # to upload to test server first
+  - `python -m twine upload --repository pypi dist/*`
 - [ ] Add tag to git commit with released version of the package as described [here](https://github.com/mdabrowski1990/uds/wiki/Repository-management#releases).
