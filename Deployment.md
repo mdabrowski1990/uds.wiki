@@ -15,7 +15,6 @@ To fully release new version of the package, please make sure that all of these 
 - [ ] Assign new version according to [semantic versioning](https://semver.org/).
 - [ ] Upload documentation for new version:
   - [ ] [UDS - ReadTheDocs](https://uds.readthedocs.io/en/)
-  - [ ] [UDS - GitHub Pages](https://mdabrowski1990.github.io/uds/)
 - [ ] Upload new version to PyPI (with release notes attached).
   - `python -m pip install -U setuptools`
   - `python -m pip install -U wheel`
