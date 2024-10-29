@@ -13,8 +13,6 @@ To check whether the package is ready for the next release, please use the check
 # Completion
 To fully release new version of the package, please make sure that all of these steps are completed:
 - [ ] Assign new version according to [semantic versioning](https://semver.org/).
-- [ ] Upload documentation for new version:
-  - [ ] [UDS - ReadTheDocs](https://uds.readthedocs.io/en/)
 - [ ] Upload new version to PyPI (with release notes attached).
   - `python -m pip install -U setuptools`
   - `python -m pip install -U wheel`
